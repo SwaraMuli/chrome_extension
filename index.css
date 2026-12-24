@@ -3,6 +3,7 @@ body{
     padding: 10px;
     font-family: Arial, Helvetica, sans-serif;
     background-color: #F5F9FC;
+       width: 500px;
 }
 
 input{
@@ -83,4 +84,10 @@ li{
 
 button {
     transition: all 0.2s ease;
+}
+.button-container {
+    display: flex;
+    gap: 8px;
+    margin-top: 5px;
+    align-items: center;
 }
