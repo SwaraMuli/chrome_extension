@@ -2,22 +2,51 @@ body{
     margin: 0px;
     padding: 10px;
     font-family: Arial, Helvetica, sans-serif;
+    background-color: #F5F9FC;
 }
 
 input{
     padding : 10px;
     width: 100%;
     box-sizing: border-box;
+    background-color: #FFFFFF;
+    border-color: #D5DFE9;
+     border: 1px solid #D5DFE9;
+    border-radius: 3px;
+}
+input:focus {
+    outline: 2px solid #315B85;
+    border-color: #315B85;
 }
 
-button{
-    background-color: #5f9341;
+#input-btn {
+    background-color: #172B4D;
     color: white;
     padding: 10px 20px;
     margin-top: 5px;
-    border: none ;
-    font-weight: bold;
+      font-weight: bold;
     cursor: pointer;
+    border: 2px solid #172B4D ;    
+}
+
+#tab-btn{
+    background-color: #315B85;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 5px;
+        font-weight: bold;
+    cursor: pointer;
+    border: 2px solid #315B85 ;    
+}
+
+#delete-btn{
+    background-color: 	#FFFFFF;
+    color:#315B85;
+    padding: 10px 20px;
+    margin-top: 5px;
+        font-weight: bold;
+    cursor: pointer;
+    border: 2px solid #315B85;
 }
 
 ul{
@@ -27,8 +56,31 @@ ul{
 }
 
 li{
-    margin-top: 5px;
+    margin-top: 8px;
 }
  a{
-    color: #5f9341;
+    color:#315B85;
+}
+
+
+#input-btn:hover {
+    background-color: #315B85;
+    border-color: #315B85;
+    transform: translateY(-2px);
+}
+
+#tab-btn:hover {
+    background-color: #172B4D;
+    border-color: #172B4D;
+    transform: translateY(-2px);
+}
+
+#delete-btn:hover {
+    background-color: #315B85;
+    color: white;
+    transform: translateY(-2px);
+}
+
+button {
+    transition: all 0.2s ease;
 }
